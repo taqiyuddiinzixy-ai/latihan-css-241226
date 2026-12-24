@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  
+}
+
+.navbar {
+  background-color: #0f6b63;
+  color: #ffffff;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 1000;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.halaman {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.dua-colom {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+  padding-bottom: 20px;
+}
+
+.kartu-kiri {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background-color: #0f6b63;
+  margin-bottom: 16px;
+}
+
+.nama-profil {
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.info-profil {
+  color: #475569;
+  line-height: 1.4;
+}
+
+.kartu-kanan {
+  flex: 2;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.kartu-kanan h2 {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+}
+
+.daftar-jadwal {
+  list-style: none;
+}
+
+.daftar-jadwal li {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+}
+
+.daftar-jadwal li:last-child {
+  border-bottom: none;
+}
+
+.kemampuan {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cita {
+  width: 250px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+footer {
+  text-align: center;
+  font-weight: bold;
+}
+
+.badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: hotpink;
+  color: white;
+  border-radius: 20px;
+  padding-inline: 4px 12px;
+  text-align: center;
+}
